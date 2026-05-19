@@ -50,14 +50,7 @@ const Hero = () => {
     { icon: FiTwitter, href: "https://twitter.com/lahari_dev", label: "Twitter" },
   ];
 
-  const floatingAnimation = {
-    y: [0, -20, 0],
-    transition: {
-      duration: 6,
-      repeat: Infinity,
-      ease: "easeInOut",
-    },
-  };
+  // Floating animation removed - will be applied inline
 
   return (
     <section
@@ -190,7 +183,14 @@ const Hero = () => {
             className="flex-1 flex justify-center lg:justify-end"
           >
             <motion.div
-              animate={floatingAnimation}
+              animate={{
+                y: [0, -20, 0],
+              }}
+              transition={{
+                duration: 6,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
               className="relative"
             >
               <div className="w-72 h-72 sm:w-96 sm:h-96 relative">
