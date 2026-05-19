@@ -2,14 +2,13 @@
 
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { FiCode, FiBox, FiLayout, FiFileText } from "react-icons/fi";
+import { FiCode, FiBox, FiLayout, FiFileText, FiGitBranch, FiTerminal } from "react-icons/fi";
 import {
   SiJavascript,
   SiPython,
   SiReact,
   SiBootstrap,
   SiHtml5,
-  SiCss3,
   SiGit
 } from "react-icons/si";
 
@@ -34,7 +33,7 @@ const Skills = () => {
         { name: "React JS", icon: SiReact, level: 85, color: "from-cyan-400 to-blue-500" },
         { name: "Bootstrap", icon: SiBootstrap, level: 90, color: "from-purple-600 to-purple-800" },
         { name: "HTML", icon: SiHtml5, level: 90, color: "from-orange-500 to-red-500" },
-        { name: "CSS", icon: SiCss3, level: 88, color: "from-blue-500 to-cyan-500" },
+        { name: "CSS", icon: FiLayout, level: 88, color: "from-blue-500 to-cyan-500" },
       ],
     },
     {
