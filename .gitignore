@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Claude Code related files
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Other files to ignore
+Resume*.pdf
+resume*.pdf
