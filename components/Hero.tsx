@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FiGithub, FiLinkedin, FiTwitter, FiDownload, FiMail } from "react-icons/fi";
+import { FiGithub, FiLinkedin, FiDownload, FiMail } from "react-icons/fi";
 import { SiLeetcode } from "react-icons/si";
 import { useEffect, useState } from "react";
 
@@ -44,10 +44,9 @@ const Hero = () => {
   }, [text, isDeleting, loopNum, typingSpeed]);
 
   const socialLinks = [
-    { icon: FiGithub, href: "https://github.com/lahari", label: "GitHub" },
-    { icon: FiLinkedin, href: "https://linkedin.com/in/lahari-mutyala-7a6930292", label: "LinkedIn" },
+    { icon: FiGithub, href: "https://github.com/laharimutyala", label: "GitHub" },
+    { icon: FiLinkedin, href: "https://www.linkedin.com/in/lahari-mutyala-7a6930292/", label: "LinkedIn" },
     { icon: SiLeetcode, href: "https://leetcode.com/lahari", label: "LeetCode" },
-    { icon: FiTwitter, href: "https://twitter.com/lahari_dev", label: "Twitter" },
   ];
 
   // Floating animation removed - will be applied inline

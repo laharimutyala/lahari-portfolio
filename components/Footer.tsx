@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FiHeart, FiGithub, FiLinkedin, FiTwitter, FiMail } from "react-icons/fi";
+import { FiHeart, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 import { SiLeetcode } from "react-icons/si";
 
 const Footer = () => {
@@ -10,13 +10,13 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: FiGithub,
-      href: "https://github.com/lahari",
+      href: "https://github.com/laharimutyala",
       label: "GitHub",
       color: "hover:text-slate-300",
     },
     {
       icon: FiLinkedin,
-      href: "https://linkedin.com/in/lahari-mutyala-7a6930292",
+      href: "https://www.linkedin.com/in/lahari-mutyala-7a6930292/",
       label: "LinkedIn",
       color: "hover:text-blue-400",
     },
@@ -25,12 +25,6 @@ const Footer = () => {
       href: "https://leetcode.com/lahari",
       label: "LeetCode",
       color: "hover:text-orange-400",
-    },
-    {
-      icon: FiTwitter,
-      href: "https://twitter.com/lahari_dev",
-      label: "Twitter",
-      color: "hover:text-cyan-400",
     },
     {
       icon: FiMail,

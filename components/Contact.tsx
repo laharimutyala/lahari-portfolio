@@ -7,7 +7,6 @@ import {
   FiMail,
   FiGithub,
   FiLinkedin,
-  FiTwitter,
   FiSend,
   FiMapPin,
   FiPhone,
@@ -75,14 +74,14 @@ const Contact = () => {
     {
       icon: FiGithub,
       label: "GitHub",
-      href: "https://github.com/lahari",
-      username: "@lahari",
+      href: "https://github.com/laharimutyala",
+      username: "@laharimutyala",
       color: "hover:text-slate-300",
     },
     {
       icon: FiLinkedin,
       label: "LinkedIn",
-      href: "https://linkedin.com/in/lahari-mutyala-7a6930292",
+      href: "https://www.linkedin.com/in/lahari-mutyala-7a6930292/",
       username: "/in/lahari-mutyala",
       color: "hover:text-blue-400",
     },
@@ -92,13 +91,6 @@ const Contact = () => {
       href: "https://leetcode.com/lahari",
       username: "@lahari",
       color: "hover:text-orange-400",
-    },
-    {
-      icon: FiTwitter,
-      label: "Twitter",
-      href: "https://twitter.com/lahari_dev",
-      username: "@lahari_dev",
-      color: "hover:text-cyan-400",
     },
   ];
 
