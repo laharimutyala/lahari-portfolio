@@ -3,28 +3,17 @@
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import {
-  SiJava,
-  SiGo,
   SiJavascript,
-  SiTypescript,
   SiPython,
-  SiSpringboot,
-  SiNodedotjs,
   SiReact,
-  SiNextdotjs,
-  SiMysql,
-  SiPostgresql,
-  SiMongodb,
-  SiRedis,
-  SiDocker,
-  SiKubernetes,
-  SiAmazonwebservices,
-  SiGooglecloud,
+  SiBootstrap,
+  SiHtml5,
+  SiCss3,
   SiGit,
-  SiGithub,
-  SiApachekafka,
-  SiLinux,
+  SiVisualstudiocode,
+  SiPostman,
 } from "react-icons/si";
+import { FiCode } from "react-icons/fi";
 
 const Skills = () => {
   const [ref, inView] = useInView({
@@ -38,24 +27,24 @@ const Skills = () => {
       skills: [
         { name: "JavaScript", icon: SiJavascript, level: 85, color: "from-yellow-400 to-yellow-600" },
         { name: "Python", icon: SiPython, level: 80, color: "from-blue-400 to-yellow-400" },
-        { name: "C", icon: SiTypescript, level: 75, color: "from-blue-500 to-blue-700" },
+        { name: "C", icon: FiCode, level: 75, color: "from-blue-500 to-blue-700" },
       ],
     },
     {
       title: "Frontend & Frameworks",
       skills: [
         { name: "React JS", icon: SiReact, level: 85, color: "from-cyan-400 to-blue-500" },
-        { name: "Bootstrap", icon: SiNextdotjs, level: 90, color: "from-purple-600 to-purple-800" },
-        { name: "HTML", icon: SiNodedotjs, level: 90, color: "from-orange-500 to-red-500" },
-        { name: "CSS", icon: SiSpringboot, level: 88, color: "from-blue-500 to-cyan-500" },
+        { name: "Bootstrap", icon: SiBootstrap, level: 90, color: "from-purple-600 to-purple-800" },
+        { name: "HTML", icon: SiHtml5, level: 90, color: "from-orange-500 to-red-500" },
+        { name: "CSS", icon: SiCss3, level: 88, color: "from-blue-500 to-cyan-500" },
       ],
     },
     {
       title: "Tools & Technologies",
       skills: [
         { name: "Git", icon: SiGit, level: 85, color: "from-orange-500 to-red-500" },
-        { name: "VS Code", icon: SiGithub, level: 90, color: "from-blue-600 to-cyan-600" },
-        { name: "Postman", icon: SiMongodb, level: 80, color: "from-orange-400 to-orange-600" },
+        { name: "VS Code", icon: SiVisualstudiocode, level: 90, color: "from-blue-600 to-cyan-600" },
+        { name: "Postman", icon: SiPostman, level: 80, color: "from-orange-400 to-orange-600" },
       ],
     },
   ];
