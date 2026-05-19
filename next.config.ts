@@ -5,7 +5,8 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: '',
+  basePath: '/lahari-portfolio',
+  assetPrefix: '/lahari-portfolio/',
   trailingSlash: true,
 };
 
