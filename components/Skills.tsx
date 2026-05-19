@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
+import { FiCode, FiBox, FiLayout, FiFileText } from "react-icons/fi";
 import {
   SiJavascript,
   SiPython,
@@ -9,11 +10,8 @@ import {
   SiBootstrap,
   SiHtml5,
   SiCss3,
-  SiGit,
-  SiVisualstudiocode,
-  SiPostman,
+  SiGit
 } from "react-icons/si";
-import { FiCode } from "react-icons/fi";
 
 const Skills = () => {
   const [ref, inView] = useInView({
@@ -43,8 +41,8 @@ const Skills = () => {
       title: "Tools & Technologies",
       skills: [
         { name: "Git", icon: SiGit, level: 85, color: "from-orange-500 to-red-500" },
-        { name: "VS Code", icon: SiVisualstudiocode, level: 90, color: "from-blue-600 to-cyan-600" },
-        { name: "Postman", icon: SiPostman, level: 80, color: "from-orange-400 to-orange-600" },
+        { name: "VS Code", icon: FiCode, level: 90, color: "from-blue-600 to-cyan-600" },
+        { name: "Postman", icon: FiBox, level: 80, color: "from-orange-400 to-orange-600" },
       ],
     },
   ];
